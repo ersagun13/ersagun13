@@ -1,16 +1,16 @@
-## Hi there 👋
+# Merhaba, ben Ersagun.
 
-<!--
-**ersagun13/ersagun13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Endüstriyel ağlar ve teknik destek tarafında çalışıyorum. GitHub’a da işime yarayan küçük test araçlarını, masaüstü uygulamalarını ve oyun denemelerini koyuyorum.
 
-Here are some ideas to get you started:
+| Proje | Ne yapıyor? |
+| --- | --- |
+| [Modbus Bench](https://github.com/ersagun13/modbus-bench) ve [RTU Frame Inspector](https://github.com/ersagun13/rtu-frame-inspector) | Modbus TCP isteklerini laboratuvarda denemek ve RTU çerçevelerini incelemek için. |
+| [Mesh to Print](https://github.com/ersagun13/mesh-to-print) | 3B modeli dilimleyiciye göndermeden önce yerelde inceler; sınırlı onarımları yalnızca istenirse uygular. |
+| [ErsagunDesk](https://github.com/ersagun13/ErsagunDesk) | Windows’ta sistem göstergelerini, medyayı ve hızlı notları bir masaüstü panelinde toplar. |
+| [Pixel Garden](https://github.com/ersagun13/pixel-garden) | Tarayıcıda çalışan küçük bir Canvas oyunu. |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portföy ve Web CV](https://ersagun.com.tr/tr/cv/) · [Tüm proje notları](https://ersagun.com.tr/tr/github/)
+
+---
+
+I work in industrial networking and technical support. Here I share small diagnostic tools, local apps and browser game experiments. [English portfolio and CV](https://ersagun.com.tr/en/cv/).
